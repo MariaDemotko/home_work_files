@@ -1,5 +1,5 @@
 from math import gcd
-from itertools import count, takewhile
+from itertools import count
 
 
 def pythagorean_triples():
